@@ -1,0 +1,24 @@
+# data and notebooks
+pandas>=2.2
+numpy
+pyarrow>=14
+scipy
+scikit-learn>=1.4
+matplotlib
+openpyxl
+jupyter
+ipykernel
+nbconvert
+nbstripout            # removes notebook outputs before a commit (company names must not reach Git)
+
+# step 01: download (geoextract API)
+requests>=2.31
+python-dotenv
+
+# steps 03-04: web scraping and text cleaning
+beautifulsoup4>=4.12
+trafilatura>=1.12
+langdetect>=1.0.9
+
+# notebook 05 (and the AutoGluon parts of notebook 04)
+autogluon.tabular[all]==1.6.4

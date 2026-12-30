@@ -1,0 +1,14 @@
+{
+  "label": "default \u00b7 text + tabular",
+  "models": null,
+  "features": "both",
+  "preset": "best_quality",
+  "time_limit": 14400,
+  "num_gpus": 0,
+  "best_model": "WeightedEnsemble_L3",
+  "removed_overlap_with_test": 11,
+  "removed_shared_site_conflicting_labels": 387,
+  "removed_shared_site_duplicates": 415,
+  "training_companies": 13302,
+  "test_companies": 842
+}

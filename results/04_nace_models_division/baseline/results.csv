@@ -1,0 +1,57 @@
+test_set,input,model,level,n,top1_acc,top3_acc,macro_f1,macro_f1_all
+VAL,I1,M0 most common,division,2169,0.136,0.286,0.003,0.003
+VAL,I1,M0 most common,section,2169,0.136,0.605,0.011,0.011
+VAL,I1,M1 TF-IDF + linear SVM,division,2169,0.591,0.794,0.382,0.377
+VAL,I1,M1 TF-IDF + linear SVM,section,2169,0.753,0.877,0.565,0.565
+PFA,I1,M0 most common,division,459,0.092,0.179,0.003,0.003
+PFA,I1,M0 most common,section,459,0.092,0.778,0.01,0.01
+PFA,I1,M1 TF-IDF + linear SVM,division,459,0.682,0.854,0.412,0.353
+PFA,I1,M1 TF-IDF + linear SVM,section,459,0.858,0.95,0.535,0.478
+VAL,I2,M0 most common,division,903,0.244,0.365,0.006,0.006
+VAL,I2,M0 most common,section,903,0.244,0.638,0.019,0.019
+VAL,I2,M1 TF-IDF + linear SVM,division,903,0.507,0.669,0.301,0.28
+VAL,I2,M1 TF-IDF + linear SVM,section,903,0.654,0.805,0.399,0.399
+PFA,I2,M0 most common,division,208,0.144,0.221,0.007,0.007
+PFA,I2,M0 most common,section,208,0.144,0.639,0.017,0.017
+PFA,I2,M1 TF-IDF + linear SVM,division,208,0.611,0.76,0.414,0.317
+PFA,I2,M1 TF-IDF + linear SVM,section,208,0.793,0.904,0.51,0.403
+VAL,I3,M0 most common,division,2561,0.17,0.312,0.004,0.004
+VAL,I3,M0 most common,section,2561,0.17,0.615,0.013,0.013
+VAL,I3,M1 TF-IDF + linear SVM,division,2561,0.599,0.79,0.389,0.384
+VAL,I3,M1 TF-IDF + linear SVM,section,2561,0.749,0.874,0.572,0.572
+PFA,I3,M0 most common,division,545,0.101,0.187,0.004,0.004
+PFA,I3,M0 most common,section,545,0.101,0.749,0.01,0.01
+PFA,I3,M1 TF-IDF + linear SVM,division,545,0.679,0.853,0.413,0.358
+PFA,I3,M1 TF-IDF + linear SVM,section,545,0.853,0.947,0.52,0.468
+VAL,I4,M0 most common,division,2661,0.169,0.312,0.004,0.004
+VAL,I4,M0 most common,section,2661,0.169,0.615,0.013,0.013
+VAL,I4,M1 TF-IDF + linear SVM,division,2661,0.599,0.784,0.376,0.361
+VAL,I4,M1 TF-IDF + linear SVM,section,2661,0.749,0.873,0.569,0.569
+PFA,I4,M0 most common,division,842,0.128,0.213,0.004,0.004
+PFA,I4,M0 most common,section,842,0.128,0.779,0.013,0.013
+PFA,I4,M1 TF-IDF + linear SVM,division,842,0.596,0.736,0.335,0.289
+PFA,I4,M1 TF-IDF + linear SVM,section,842,0.77,0.906,0.418,0.376
+VAL_both,I1,M0 most common,division,511,0.157,0.297,0.005,0.005
+VAL_both,I1,M0 most common,section,511,0.157,0.616,0.013,0.013
+VAL_both,I1,M1 TF-IDF + linear SVM,division,511,0.579,0.775,0.423,0.409
+VAL_both,I1,M1 TF-IDF + linear SVM,section,511,0.724,0.873,0.543,0.543
+VAL_both,I2,M0 most common,division,511,0.157,0.297,0.005,0.005
+VAL_both,I2,M0 most common,section,511,0.157,0.616,0.013,0.013
+VAL_both,I2,M1 TF-IDF + linear SVM,division,511,0.468,0.638,0.317,0.283
+VAL_both,I2,M1 TF-IDF + linear SVM,section,511,0.658,0.8,0.376,0.376
+VAL_both,I3,M0 most common,division,511,0.157,0.297,0.005,0.005
+VAL_both,I3,M0 most common,section,511,0.157,0.616,0.013,0.013
+VAL_both,I3,M1 TF-IDF + linear SVM,division,511,0.583,0.779,0.445,0.43
+VAL_both,I3,M1 TF-IDF + linear SVM,section,511,0.732,0.879,0.561,0.561
+PFA_both,I1,M0 most common,division,122,0.139,0.213,0.008,0.008
+PFA_both,I1,M0 most common,section,122,0.139,0.672,0.019,0.019
+PFA_both,I1,M1 TF-IDF + linear SVM,division,122,0.639,0.82,0.459,0.37
+PFA_both,I1,M1 TF-IDF + linear SVM,section,122,0.869,0.943,0.625,0.541
+PFA_both,I2,M0 most common,division,122,0.139,0.213,0.008,0.008
+PFA_both,I2,M0 most common,section,122,0.139,0.672,0.019,0.019
+PFA_both,I2,M1 TF-IDF + linear SVM,division,122,0.574,0.746,0.421,0.284
+PFA_both,I2,M1 TF-IDF + linear SVM,section,122,0.746,0.902,0.411,0.297
+PFA_both,I3,M0 most common,division,122,0.139,0.213,0.008,0.008
+PFA_both,I3,M0 most common,section,122,0.139,0.672,0.019,0.019
+PFA_both,I3,M1 TF-IDF + linear SVM,division,122,0.631,0.852,0.451,0.363
+PFA_both,I3,M1 TF-IDF + linear SVM,section,122,0.844,0.951,0.633,0.548

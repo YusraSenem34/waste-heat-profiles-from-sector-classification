@@ -1,0 +1,3 @@
+test_set,input,model,level,n,top1_acc,top3_acc,macro_f1,macro_f1_all
+PFA,I3,AutoGluon medium_quality,division,545,0.396,0.582,0.184,0.177
+PFA,I3,AutoGluon medium_quality,section,545,0.686,0.894,0.249,0.249

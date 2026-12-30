@@ -1,0 +1,26 @@
+# environments and editor files
+venv/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.vscode/
+~$*
+
+# secrets
+.env
+
+# data and large trained models (see README: Data availability)
+data/
+models/
+
+# files with company names or company identifiers (repository is public)
+results/**/pfa_predictions_*.csv
+results/**/val_predictions_*.csv
+results/**/*.npz
+results/**/log_*.txt
+*.xlsx
+notebooks/*.html
+notebooks/*_done.ipynb
+*.log
+
+# local lock file is committed on purpose: requirements-lock.txt

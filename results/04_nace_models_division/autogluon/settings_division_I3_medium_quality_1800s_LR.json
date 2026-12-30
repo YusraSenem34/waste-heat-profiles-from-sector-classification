@@ -1,0 +1,19 @@
+{
+  "train": "c:\\Users\\User\\OneDrive\\Belgeler\\MasterThesis\\master-thesis-repo\\Scraping\\web_text\\training_pool_relaxed_web.parquet",
+  "test": "c:\\Users\\User\\OneDrive\\Belgeler\\MasterThesis\\master-thesis-repo\\Scraping\\web_text\\pfa_test_labelled_web.parquet",
+  "level": "division",
+  "input": "I3",
+  "preset": "medium_quality",
+  "time_limit": 1800,
+  "max_words": 2000,
+  "with_catboost": false,
+  "models": [
+    "LR"
+  ],
+  "out": "c:\\Users\\User\\OneDrive\\Belgeler\\MasterThesis\\master-thesis-repo\\Models\\results_autogluon",
+  "removed_overlap_with_test": 11,
+  "removed_shared_site_conflicting_labels": 387,
+  "removed_shared_site_duplicates": 415,
+  "training_companies": 13302,
+  "test_companies": 842
+}

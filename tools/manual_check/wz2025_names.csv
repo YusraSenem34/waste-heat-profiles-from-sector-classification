@@ -1,0 +1,265 @@
+wz_group,group_name_de,division,division_name_de,section_name_de
+01.1,Anbau ein- und zweijähriger Pflanzen,01,"Landwirtschaft, Jagd und damit verbundene Tätigkeiten","A – Land- und Forstwirtschaft, Fischerei"
+01.2,Anbau mehrjähriger Pflanzen,01,"Landwirtschaft, Jagd und damit verbundene Tätigkeiten","A – Land- und Forstwirtschaft, Fischerei"
+01.3,"Betrieb von Baumschulen, sowie Anbau von Pflanzen zu Vermehrungszwecken",01,"Landwirtschaft, Jagd und damit verbundene Tätigkeiten","A – Land- und Forstwirtschaft, Fischerei"
+01.4,Tierhaltung,01,"Landwirtschaft, Jagd und damit verbundene Tätigkeiten","A – Land- und Forstwirtschaft, Fischerei"
+01.5,Gemischte Landwirtschaft,01,"Landwirtschaft, Jagd und damit verbundene Tätigkeiten","A – Land- und Forstwirtschaft, Fischerei"
+01.6,Erbringung von landwirtschaftlichen Dienstleistungen und nach der Ernte anfallende Tätigkeiten,01,"Landwirtschaft, Jagd und damit verbundene Tätigkeiten","A – Land- und Forstwirtschaft, Fischerei"
+02.1,Forstwirtschaft ,02,Forstwirtschaft und Holzeinschlag,"A – Land- und Forstwirtschaft, Fischerei"
+02.2,Holzeinschlag,02,Forstwirtschaft und Holzeinschlag,"A – Land- und Forstwirtschaft, Fischerei"
+02.4,Erbringung von Dienstleistungen für Forstwirtschaft und Holzeinschlag,02,Forstwirtschaft und Holzeinschlag,"A – Land- und Forstwirtschaft, Fischerei"
+03.1,Fischerei,03,Fischerei und Aquakultur,"A – Land- und Forstwirtschaft, Fischerei"
+03.2,Aquakultur,03,Fischerei und Aquakultur,"A – Land- und Forstwirtschaft, Fischerei"
+05.1,Steinkohlenbergbau,05,Kohlenbergbau,B – Bergbau und Gewinnung von Steinen und Erden
+05.2,Braunkohlenbergbau,05,Kohlenbergbau,B – Bergbau und Gewinnung von Steinen und Erden
+06.1,Gewinnung von Erdöl,06,Gewinnung von Erdöl und Erdgas,B – Bergbau und Gewinnung von Steinen und Erden
+06.2,Gewinnung von Erdgas,06,Gewinnung von Erdöl und Erdgas,B – Bergbau und Gewinnung von Steinen und Erden
+08.1,"Gewinnung von Natursteinen, Kies, Sand, Ton und Kaolin",08,"Gewinnung von Steinen und Erden, sonstiger Bergbau",B – Bergbau und Gewinnung von Steinen und Erden
+08.9,Sonstiger Bergbau; Gewinnung von Steinen und Erden a. n. g.,08,"Gewinnung von Steinen und Erden, sonstiger Bergbau",B – Bergbau und Gewinnung von Steinen und Erden
+09.9,Erbringung von Dienstleistungen für den sonstigen Bergbau und die Gewinnung von Steinen und Erden,09,Erbringung von Dienstleistungen für den Bergbau und für die Gewinnung von Steinen und Erden,B – Bergbau und Gewinnung von Steinen und Erden
+10.1,Schlachten und Fleischverarbeitung,10,Herstellung von Nahrungs- und Futtermitteln,C – Verarbeitendes Gewerbe
+10.2,Fischverarbeitung,10,Herstellung von Nahrungs- und Futtermitteln,C – Verarbeitendes Gewerbe
+10.3,Obst- und Gemüseverarbeitung,10,Herstellung von Nahrungs- und Futtermitteln,C – Verarbeitendes Gewerbe
+10.4,Herstellung von pflanzlichen und tierischen Ölen und Fetten,10,Herstellung von Nahrungs- und Futtermitteln,C – Verarbeitendes Gewerbe
+10.5,Herstellung von Milcherzeugnissen und Speiseeis,10,Herstellung von Nahrungs- und Futtermitteln,C – Verarbeitendes Gewerbe
+10.6,"Mahl- und Schälmühlen, Herstellung von Stärke und Stärkeerzeugnissen",10,Herstellung von Nahrungs- und Futtermitteln,C – Verarbeitendes Gewerbe
+10.7,Herstellung von Back- und Teigwaren,10,Herstellung von Nahrungs- und Futtermitteln,C – Verarbeitendes Gewerbe
+10.8,Herstellung von sonstigen Nahrungsmitteln,10,Herstellung von Nahrungs- und Futtermitteln,C – Verarbeitendes Gewerbe
+10.9,Herstellung von Futtermitteln,10,Herstellung von Nahrungs- und Futtermitteln,C – Verarbeitendes Gewerbe
+11.0,Getränkeherstellung,11,Getränkeherstellung,C – Verarbeitendes Gewerbe
+12.0,Tabakverarbeitung,12,Tabakverarbeitung,C – Verarbeitendes Gewerbe
+13.1,Spinnstoffaufbereitung und Spinnerei,13,Herstellung von Textilien,C – Verarbeitendes Gewerbe
+13.2,Weberei,13,Herstellung von Textilien,C – Verarbeitendes Gewerbe
+13.3,Veredlung von Textilien und Bekleidung,13,Herstellung von Textilien,C – Verarbeitendes Gewerbe
+13.9,Herstellung von sonstigen Textilwaren,13,Herstellung von Textilien,C – Verarbeitendes Gewerbe
+14.1,Herstellung von Bekleidung aus gewirktem und gestricktem Stoff,14,Herstellung von Bekleidung,C – Verarbeitendes Gewerbe
+14.2,Herstellung von Bekleidung und Bekleidungszubehör,14,Herstellung von Bekleidung,C – Verarbeitendes Gewerbe
+15.1,"Gerben, Färben, Zurichten von Leder und Fellen; Herstellung von Reisegepäck, Handtaschen, Sattlerwaren und Geschirren",15,"Herstellung von Leder, Lederwaren und ähnlichen Produkten aus anderen Materialen",C – Verarbeitendes Gewerbe
+15.2,Herstellung von Schuhen,15,"Herstellung von Leder, Lederwaren und ähnlichen Produkten aus anderen Materialen",C – Verarbeitendes Gewerbe
+16.1,"Säge-, Hobel- und Holzimprägnierwerke; Bearbeitung und Veredlung von Holz",16,"Herstellung von Holz-, Flecht-, Korb- und Korkwaren, ohne Möbel",C – Verarbeitendes Gewerbe
+16.2,"Herstellung von sonstigen Holz-, Kork-, Flecht- und Korbwaren",16,"Herstellung von Holz-, Flecht-, Korb- und Korkwaren, ohne Möbel",C – Verarbeitendes Gewerbe
+17.1,"Herstellung von Holz- und Zellstoff, Papier, Karton und Pappe",17,"Herstellung von Papier, Pappe und Waren daraus",C – Verarbeitendes Gewerbe
+17.2,"Herstellung von Waren aus Papier, Karton und Pappe",17,"Herstellung von Papier, Pappe und Waren daraus",C – Verarbeitendes Gewerbe
+18.1,Herstellung von Druckerzeugnissen,18,"Herstellung von Druckerzeugnissen; Vervielfältigung von bespielten Ton-, Bild- und Datenträgern",C – Verarbeitendes Gewerbe
+18.2,"Vervielfältigung von bespielten Ton-, Bild- und Datenträgern",18,"Herstellung von Druckerzeugnissen; Vervielfältigung von bespielten Ton-, Bild- und Datenträgern",C – Verarbeitendes Gewerbe
+19.1,Kokerei,19,Kokerei und Mineralölverarbeitung,C – Verarbeitendes Gewerbe
+19.2,Herstellung von Mineralölerzeugnissen und von fossilen Brennstoffen,19,Kokerei und Mineralölverarbeitung,C – Verarbeitendes Gewerbe
+20.1,"Herstellung von chemischen Grundstoffen, Düngemitteln und Stickstoffverbindungen, Kunststoffen in Primärformen und synthetischem Kautschuk in Primärformen",20,Herstellung von chemischen Erzeugnissen,C – Verarbeitendes Gewerbe
+20.2,"Herstellung von Schädlingsbekämpfungs-, Pflanzenschutz- und Desinfektionsmitteln",20,Herstellung von chemischen Erzeugnissen,C – Verarbeitendes Gewerbe
+20.3,"Herstellung von Anstrichmitteln, Druckfarben und Kitten",20,Herstellung von chemischen Erzeugnissen,C – Verarbeitendes Gewerbe
+20.4,"Herstellung von Wasch-, Reinigungs- und Poliermitteln",20,Herstellung von chemischen Erzeugnissen,C – Verarbeitendes Gewerbe
+20.5,Herstellung von sonstigen chemischen Erzeugnissen,20,Herstellung von chemischen Erzeugnissen,C – Verarbeitendes Gewerbe
+20.6,Herstellung von Chemiefasern,20,Herstellung von chemischen Erzeugnissen,C – Verarbeitendes Gewerbe
+21.1,Herstellung von pharmazeutischen Grundstoffen,21,Herstellung von pharmazeutischen Erzeugnissen,C – Verarbeitendes Gewerbe
+21.2,Herstellung von pharmazeutischen Spezialitäten und sonstigen pharmazeutischen Erzeugnissen,21,Herstellung von pharmazeutischen Erzeugnissen,C – Verarbeitendes Gewerbe
+22.1,Herstellung von Gummiwaren,22,Herstellung von Gummi- und Kunststoffwaren,C – Verarbeitendes Gewerbe
+22.2,Herstellung von Kunststoffwaren,22,Herstellung von Gummi- und Kunststoffwaren,C – Verarbeitendes Gewerbe
+23.1,Herstellung von Glas und Glaswaren,23,"Herstellung von Glas und Glaswaren, Keramik, Verarbeitung von Steinen und Erden",C – Verarbeitendes Gewerbe
+23.2,Herstellung von feuerfesten keramischen Werkstoffen und Waren,23,"Herstellung von Glas und Glaswaren, Keramik, Verarbeitung von Steinen und Erden",C – Verarbeitendes Gewerbe
+23.3,Herstellung von keramischen Baumaterialien,23,"Herstellung von Glas und Glaswaren, Keramik, Verarbeitung von Steinen und Erden",C – Verarbeitendes Gewerbe
+23.4,Herstellung von sonstigen Porzellan- und keramischen Erzeugnissen,23,"Herstellung von Glas und Glaswaren, Keramik, Verarbeitung von Steinen und Erden",C – Verarbeitendes Gewerbe
+23.5,"Herstellung von Zement, Kalk und gebranntem Gips",23,"Herstellung von Glas und Glaswaren, Keramik, Verarbeitung von Steinen und Erden",C – Verarbeitendes Gewerbe
+23.6,"Herstellung von Erzeugnissen aus Beton, Zement und Gips",23,"Herstellung von Glas und Glaswaren, Keramik, Verarbeitung von Steinen und Erden",C – Verarbeitendes Gewerbe
+23.7,Be- und Verarbeitung von Naturwerksteinen und Natursteinen,23,"Herstellung von Glas und Glaswaren, Keramik, Verarbeitung von Steinen und Erden",C – Verarbeitendes Gewerbe
+23.9,Herstellung von Schleifkörpern und Schleifmitteln auf Unterlage sowie sonstigen Erzeugnissen aus nichtmetallischen Mineralien a. n. g.,23,"Herstellung von Glas und Glaswaren, Keramik, Verarbeitung von Steinen und Erden",C – Verarbeitendes Gewerbe
+24.1,"Erzeugung von Roheisen, Stahl und Ferrolegierungen",24,Metallerzeugung und -bearbeitung,C – Verarbeitendes Gewerbe
+24.2,"Herstellung von Stahlrohren, Rohrform-, Rohrverschluss- und Rohrverbindungsstücken aus Stahl",24,Metallerzeugung und -bearbeitung,C – Verarbeitendes Gewerbe
+24.3,Sonstige erste Bearbeitung von Eisen und Stahl,24,Metallerzeugung und -bearbeitung,C – Verarbeitendes Gewerbe
+24.4,Erzeugung und erste Bearbeitung von NE-Metallen,24,Metallerzeugung und -bearbeitung,C – Verarbeitendes Gewerbe
+24.5,Gießereien,24,Metallerzeugung und -bearbeitung,C – Verarbeitendes Gewerbe
+25.1,Stahl- und Leichtmetallbau,25,Herstellung von Metallerzeugnissen,C – Verarbeitendes Gewerbe
+25.2,Herstellung von Metalltanks und -behältern,25,Herstellung von Metallerzeugnissen,C – Verarbeitendes Gewerbe
+25.3,Herstellung von Waffen und Munition,25,Herstellung von Metallerzeugnissen,C – Verarbeitendes Gewerbe
+25.4,"Herstellung von Schmiede-, Press-, Zieh- und Stanzteilen und pulvermetallurgischen Erzeugnissen",25,Herstellung von Metallerzeugnissen,C – Verarbeitendes Gewerbe
+25.5,Oberflächenveredlung und Wärmebehandlung; Metallbearbeitung,25,Herstellung von Metallerzeugnissen,C – Verarbeitendes Gewerbe
+25.6,"Herstellung von Schneidwaren, Werkzeugen, Schlössern und Beschlägen aus unedlen Metallen",25,Herstellung von Metallerzeugnissen,C – Verarbeitendes Gewerbe
+25.9,Herstellung von sonstigen Metallwaren,25,Herstellung von Metallerzeugnissen,C – Verarbeitendes Gewerbe
+26.1,Herstellung von elektronischen Bauelementen und Leiterplatten,26,"Herstellung von Datenverarbeitungsgeräten, elektronischen und optischen Erzeugnissen",C – Verarbeitendes Gewerbe
+26.2,Herstellung von Datenverarbeitungsgeräten und peripheren Geräten,26,"Herstellung von Datenverarbeitungsgeräten, elektronischen und optischen Erzeugnissen",C – Verarbeitendes Gewerbe
+26.3,Herstellung von Geräten und Einrichtungen der Telekommunikationstechnik,26,"Herstellung von Datenverarbeitungsgeräten, elektronischen und optischen Erzeugnissen",C – Verarbeitendes Gewerbe
+26.4,Herstellung von Geräten der Unterhaltungselektronik,26,"Herstellung von Datenverarbeitungsgeräten, elektronischen und optischen Erzeugnissen",C – Verarbeitendes Gewerbe
+26.5,Herstellung von Mess- und Kontrollinstrumenten sowie Uhren,26,"Herstellung von Datenverarbeitungsgeräten, elektronischen und optischen Erzeugnissen",C – Verarbeitendes Gewerbe
+26.6,Herstellung von Bestrahlungs- und Elektrotherapiegeräten und elektromedizinischen Geräten,26,"Herstellung von Datenverarbeitungsgeräten, elektronischen und optischen Erzeugnissen",C – Verarbeitendes Gewerbe
+26.7,Herstellung von optischen und fotografischen Instrumenten und Geräten sowie von magnetischen und optischen Datenträgern,26,"Herstellung von Datenverarbeitungsgeräten, elektronischen und optischen Erzeugnissen",C – Verarbeitendes Gewerbe
+27.1,"Herstellung von Elektromotoren, Generatoren, Transformatoren, Elektrizitätsverteilungs- und -schalteinrichtungen",27,Herstellung von elektrischen Ausrüstungen,C – Verarbeitendes Gewerbe
+27.2,Herstellung von Batterien und Akkumulatoren,27,Herstellung von elektrischen Ausrüstungen,C – Verarbeitendes Gewerbe
+27.3,Herstellung von Kabeln und elektrischem Installationsmaterial,27,Herstellung von elektrischen Ausrüstungen,C – Verarbeitendes Gewerbe
+27.4,Herstellung von Lampen und Leuchten,27,Herstellung von elektrischen Ausrüstungen,C – Verarbeitendes Gewerbe
+27.5,Herstellung von Haushaltsgeräten,27,Herstellung von elektrischen Ausrüstungen,C – Verarbeitendes Gewerbe
+27.9,Herstellung von sonstigen elektrischen Ausrüstungen und Geräten,27,Herstellung von elektrischen Ausrüstungen,C – Verarbeitendes Gewerbe
+28.1,Herstellung von nicht wirtschaftszweigspezifischen Maschinen,28,Maschinenbau a. n. g.,C – Verarbeitendes Gewerbe
+28.2,Herstellung von sonstigen nicht wirtschaftszweigspezifischen Maschinen,28,Maschinenbau a. n. g.,C – Verarbeitendes Gewerbe
+28.3,Herstellung von land- und forstwirtschaftlichen Maschinen,28,Maschinenbau a. n. g.,C – Verarbeitendes Gewerbe
+28.4,Herstellung von Werkzeugmaschinen,28,Maschinenbau a. n. g.,C – Verarbeitendes Gewerbe
+28.9,Herstellung von Maschinen für sonstige bestimmte Wirtschaftszweige,28,Maschinenbau a. n. g.,C – Verarbeitendes Gewerbe
+29.1,Herstellung von Kraftwagen und Kraftwagenmotoren,29,Herstellung von Kraftwagen und Kraftwagenteilen,C – Verarbeitendes Gewerbe
+29.2,"Herstellung von Karosserien, Aufbauten und Anhängern",29,Herstellung von Kraftwagen und Kraftwagenteilen,C – Verarbeitendes Gewerbe
+29.3,Herstellung von Teilen und Zubehör für Kraftwagen,29,Herstellung von Kraftwagen und Kraftwagenteilen,C – Verarbeitendes Gewerbe
+30.1,Schiff- und Bootsbau,30,Sonstiger Fahrzeugbau,C – Verarbeitendes Gewerbe
+30.2,Schienenfahrzeugbau,30,Sonstiger Fahrzeugbau,C – Verarbeitendes Gewerbe
+30.3,Luft- und Raumfahrzeugbau,30,Sonstiger Fahrzeugbau,C – Verarbeitendes Gewerbe
+30.4,Herstellung von militärischen Kampffahrzeugen,30,Sonstiger Fahrzeugbau,C – Verarbeitendes Gewerbe
+30.9,Herstellung von Beförderungsmitteln,30,Sonstiger Fahrzeugbau,C – Verarbeitendes Gewerbe
+31.0,Herstellung von Möbeln,31,Herstellung von Möbeln,C – Verarbeitendes Gewerbe
+32.1,"Herstellung von Münzen, Schmuck und ähnlichen Erzeugnissen",32,Herstellung von sonstigen Waren,C – Verarbeitendes Gewerbe
+32.2,Herstellung von Musikinstrumenten,32,Herstellung von sonstigen Waren,C – Verarbeitendes Gewerbe
+32.3,Herstellung von Sportgeräten,32,Herstellung von sonstigen Waren,C – Verarbeitendes Gewerbe
+32.4,Herstellung von Spielwaren,32,Herstellung von sonstigen Waren,C – Verarbeitendes Gewerbe
+32.5,Herstellung von medizinischen und zahnmedizinischen Apparaten und Materialien,32,Herstellung von sonstigen Waren,C – Verarbeitendes Gewerbe
+32.9,Herstellung von Erzeugnissen a. n. g.,32,Herstellung von sonstigen Waren,C – Verarbeitendes Gewerbe
+33.1,"Reparatur und Instandhaltung von Metallerzeugnissen, Maschinen und Ausrüstungen",33,"Reparatur, Instandhaltung und Installation von Maschinen und Ausrüstungen",C – Verarbeitendes Gewerbe
+33.2,Installation von Industriemaschinen und -ausrüstungen,33,"Reparatur, Instandhaltung und Installation von Maschinen und Ausrüstungen",C – Verarbeitendes Gewerbe
+35.1,Elektrizitätsversorgung,35,Energieversorgung,D – Energieversorgung
+35.2,Gasversorgung,35,Energieversorgung,D – Energieversorgung
+35.3,Wärme- und Kälteversorgung,35,Energieversorgung,D – Energieversorgung
+35.4,Tätigkeiten von Strom- und Erdgasmaklerinnen und -maklern,35,Energieversorgung,D – Energieversorgung
+36.0,Wasserversorgung,36,Wasserversorgung,E – Wasserversorgung; Abwasser- und Abfallentsorgung und Beseitigung von Umweltverschmutzungen
+37.0,Abwasserentsorgung,37,Abwasserentsorgung,E – Wasserversorgung; Abwasser- und Abfallentsorgung und Beseitigung von Umweltverschmutzungen
+38.1,Sammlung von Abfällen,38,"Sammlung, Behandlung und Beseitigung von Abfällen",E – Wasserversorgung; Abwasser- und Abfallentsorgung und Beseitigung von Umweltverschmutzungen
+38.2,Verwertung von Abfällen,38,"Sammlung, Behandlung und Beseitigung von Abfällen",E – Wasserversorgung; Abwasser- und Abfallentsorgung und Beseitigung von Umweltverschmutzungen
+38.3,Abfallbeseitigung ohne Verwertung,38,"Sammlung, Behandlung und Beseitigung von Abfällen",E – Wasserversorgung; Abwasser- und Abfallentsorgung und Beseitigung von Umweltverschmutzungen
+39.0,Beseitigung von Umweltverschmutzungen und sonstige Tätigkeiten in der Abfallbewirtschaftung,39,Beseitigung von Umweltverschmutzungen und sonstige Tätigkeiten in der Abfallbewirtschaftung,E – Wasserversorgung; Abwasser- und Abfallentsorgung und Beseitigung von Umweltverschmutzungen
+41.0,Hochbau,41,Hochbau,F – Baugewerbe
+42.1,Bau von Straßen und Bahnverkehrsstrecken,42,Tiefbau,F – Baugewerbe
+42.2,Bau von Versorgungseinrichtungen,42,Tiefbau,F – Baugewerbe
+42.9,Sonstiger Tiefbau,42,Tiefbau,F – Baugewerbe
+43.1,Abbrucharbeiten und vorbereitende Baustellenarbeiten ,43,"Vorbereitende Baustellenarbeiten, Bauinstallation und sonstiges Ausbaugewerbe",F – Baugewerbe
+43.2,Bauinstallation,43,"Vorbereitende Baustellenarbeiten, Bauinstallation und sonstiges Ausbaugewerbe",F – Baugewerbe
+43.3,Sonstiger Ausbau,43,"Vorbereitende Baustellenarbeiten, Bauinstallation und sonstiges Ausbaugewerbe",F – Baugewerbe
+43.4,Spezialisierte Bautätigkeiten im Hochbau,43,"Vorbereitende Baustellenarbeiten, Bauinstallation und sonstiges Ausbaugewerbe",F – Baugewerbe
+43.5,Spezialisierte Bautätigkeiten im Tiefbau,43,"Vorbereitende Baustellenarbeiten, Bauinstallation und sonstiges Ausbaugewerbe",F – Baugewerbe
+43.6,Vermittlungstätigkeiten für spezialisierte Bautätigkeiten,43,"Vorbereitende Baustellenarbeiten, Bauinstallation und sonstiges Ausbaugewerbe",F – Baugewerbe
+43.9,Sonstige spezialisierte Bautätigkeiten,43,"Vorbereitende Baustellenarbeiten, Bauinstallation und sonstiges Ausbaugewerbe",F – Baugewerbe
+46.1,Handelsvermittlung,46,Großhandel,G – Handel
+46.2,Großhandel mit landwirtschaftlichen Grundstoffen und lebenden Tieren,46,Großhandel,G – Handel
+46.3,"Großhandel mit Nahrungs- und Genussmitteln, Getränken und Tabakwaren",46,Großhandel,G – Handel
+46.4,Großhandel mit Gebrauchs- und Verbrauchsgütern,46,Großhandel,G – Handel
+46.5,Großhandel mit Geräten der Informations- und Kommunikationstechnik,46,Großhandel,G – Handel
+46.6,"Großhandel mit sonstigen Maschinen, Ausrüstungen und Zubehör",46,Großhandel,G – Handel
+46.7,"Großhandel mit Kraftwagen, Krafträdern, deren Teilen und Zubehör",46,Großhandel,G – Handel
+46.8,Sonstiger Großhandel,46,Großhandel,G – Handel
+46.9,Großhandel ohne ausgeprägten Schwerpunkt,46,Großhandel,G – Handel
+47.1,Einzelhandel mit Waren verschiedener Art,47,Einzelhandel,G – Handel
+47.2,"Einzelhandel mit Nahrungs- und Genussmitteln, Getränken und Tabakwaren",47,Einzelhandel,G – Handel
+47.3,Einzelhandel mit Motorenkraftstoffen,47,Einzelhandel,G – Handel
+47.4,Einzelhandel mit Geräten der Informations- und Kommunikationstechnik,47,Einzelhandel,G – Handel
+47.5,"Einzelhandel mit sonstigen Haushaltsgeräten, Textilien, Heimwerker- und Einrichtungsbedarf",47,Einzelhandel,G – Handel
+47.6,"Einzelhandel mit Verlagsprodukten, Sportausrüstungen und Spielwaren",47,Einzelhandel,G – Handel
+47.7,"Einzelhandel mit sonstigen Gütern, ohne Kraftwagen und Krafträder",47,Einzelhandel,G – Handel
+47.8,"Einzelhandel mit Kraftwagen, Krafträdern, deren Teilen und Zubehör",47,Einzelhandel,G – Handel
+47.9,Vermittlungstätigkeiten für den Einzelhandel,47,Einzelhandel,G – Handel
+49.1,Personenbeförderung im Schienenverkehr,49,Landverkehr und Transport in Rohrfernleitungen,H – Verkehr und Lagerei
+49.2,Güterbeförderung im Schienenverkehr ,49,Landverkehr und Transport in Rohrfernleitungen,H – Verkehr und Lagerei
+49.3,Sonstige Personenbeförderung im Landverkehr,49,Landverkehr und Transport in Rohrfernleitungen,H – Verkehr und Lagerei
+49.4,"Güterbeförderung im Straßenverkehr, Umzugstransporte",49,Landverkehr und Transport in Rohrfernleitungen,H – Verkehr und Lagerei
+49.5,Transport in Rohrfernleitungen,49,Landverkehr und Transport in Rohrfernleitungen,H – Verkehr und Lagerei
+50.1,Personenbeförderung in der Hochsee- und Küstenschifffahrt,50,Schifffahrt,H – Verkehr und Lagerei
+50.2,Güterbeförderung in der Hochsee- und Küstenschifffahrt,50,Schifffahrt,H – Verkehr und Lagerei
+50.3,Personenbeförderung in der Binnenschifffahrt,50,Schifffahrt,H – Verkehr und Lagerei
+50.4,Güterbeförderung in der Binnenschifffahrt,50,Schifffahrt,H – Verkehr und Lagerei
+51.1,Personenbeförderung in der Luftfahrt,51,Luftfahrt,H – Verkehr und Lagerei
+51.2,Güterbeförderung in der Luftfahrt und Raumtransport,51,Luftfahrt,H – Verkehr und Lagerei
+52.1,Lagerei,52,Lagerei sowie Erbringung von sonstigen Dienstleistungen für den Verkehr,H – Verkehr und Lagerei
+52.2,Erbringung von sonstigen Dienstleistungen für den Verkehr,52,Lagerei sowie Erbringung von sonstigen Dienstleistungen für den Verkehr,H – Verkehr und Lagerei
+52.3,Vermittlungstätigkeiten für den Verkehr,52,Lagerei sowie Erbringung von sonstigen Dienstleistungen für den Verkehr,H – Verkehr und Lagerei
+53.1,Postdienste von Universaldienstleistungsanbietern,53,"Post-, Kurier- und Expressdienste",H – Verkehr und Lagerei
+53.2,"Sonstige Post-, Kurier- und Expressdienste",53,"Post-, Kurier- und Expressdienste",H – Verkehr und Lagerei
+55.1,"Hotels, Gasthöfe und Pensionen",55,Beherbergung,I – Gastgewerbe
+55.2,Ferienunterkünfte und ähnliche Beherbergungsstätten,55,Beherbergung,I – Gastgewerbe
+55.3,Campingplätze,55,Beherbergung,I – Gastgewerbe
+55.9,Sonstige Beherbergungsstätten,55,Beherbergung,I – Gastgewerbe
+56.1,"Restaurants, Gaststätten, Imbissstuben, Cafés, Eissalons u. Ä.",56,Gastronomie,I – Gastgewerbe
+56.2,Caterer und Erbringung sonstiger Verpflegungsdienstleistungen,56,Gastronomie,I – Gastgewerbe
+56.3,Ausschank von Getränken,56,Gastronomie,I – Gastgewerbe
+56.4,Vermittlungstätigkeiten für gastronomische Dienstleistungen,56,Gastronomie,I – Gastgewerbe
+58.1,"Verlegen von Büchern und Zeitschriften; sonstiges Verlagswesen, ohne Software",58,Verlagswesen,"J – Verlagswesen, Rundfunk sowie Erstellung und Verbreitung von Medieninhalten"
+59.1,"Herstellung von Filmen und Fernsehprogrammen, deren Verleih und Vertrieb; Kinos",59,"Herstellung, Verleih und Vertrieb von Filmen und Fernsehprogrammen; Kinos; Tonstudios und Verlegen von Musik","J – Verlagswesen, Rundfunk sowie Erstellung und Verbreitung von Medieninhalten"
+59.2,Tonstudios; Herstellung von Hörfunkbeiträgen; Verlegen von bespielten Tonträgern und Musikalien,59,"Herstellung, Verleih und Vertrieb von Filmen und Fernsehprogrammen; Kinos; Tonstudios und Verlegen von Musik","J – Verlagswesen, Rundfunk sowie Erstellung und Verbreitung von Medieninhalten"
+60.1,Hörfunkveranstalter und Verbreitung von Audioinhalten,60,"Rundfunkveranstalter, Nachrichtenagenturen und sonstige Verbreitung von Medieninhalten","J – Verlagswesen, Rundfunk sowie Erstellung und Verbreitung von Medieninhalten"
+60.2,Fernsehveranstalter und Verbreitung von Videoinhalten,60,"Rundfunkveranstalter, Nachrichtenagenturen und sonstige Verbreitung von Medieninhalten","J – Verlagswesen, Rundfunk sowie Erstellung und Verbreitung von Medieninhalten"
+61.1,"Leitungsgebundene, drahtlose und satellitengestützte Telekommunikation",61,Telekommunikation,"K – Telekommunikation, Softwareentwicklung, IT-Beratung und Erbringung sonstiger Dienstleistungen der Informationstechnologie und der Computerinfrastruktur"
+61.9,Sonstige Telekommunikation,61,Telekommunikation,"K – Telekommunikation, Softwareentwicklung, IT-Beratung und Erbringung sonstiger Dienstleistungen der Informationstechnologie und der Computerinfrastruktur"
+62.1,Programmierungstätigkeiten,62,Erbringung von Dienstleistungen der Informationstechnologie,"K – Telekommunikation, Softwareentwicklung, IT-Beratung und Erbringung sonstiger Dienstleistungen der Informationstechnologie und der Computerinfrastruktur"
+62.2,Erbringung von Dienstleistungen der IT-Beratung sowie des Betriebs von Datenverarbeitungseinrichtungen,62,Erbringung von Dienstleistungen der Informationstechnologie,"K – Telekommunikation, Softwareentwicklung, IT-Beratung und Erbringung sonstiger Dienstleistungen der Informationstechnologie und der Computerinfrastruktur"
+62.9,Erbringung von sonstigen Dienstleistungen der Informationstechnologie,62,Erbringung von Dienstleistungen der Informationstechnologie,"K – Telekommunikation, Softwareentwicklung, IT-Beratung und Erbringung sonstiger Dienstleistungen der Informationstechnologie und der Computerinfrastruktur"
+63.1,"Datenverarbeitung, Hosting und damit verbundene Tätigkeiten",63,"Datenverarbeitung, Hosting und Erbringung sonstiger Informationsdienstleistungen","K – Telekommunikation, Softwareentwicklung, IT-Beratung und Erbringung sonstiger Dienstleistungen der Informationstechnologie und der Computerinfrastruktur"
+63.9,Web-Suchportale und Erbringung von sonstigen Informationsdienstleistungen,63,"Datenverarbeitung, Hosting und Erbringung sonstiger Informationsdienstleistungen","K – Telekommunikation, Softwareentwicklung, IT-Beratung und Erbringung sonstiger Dienstleistungen der Informationstechnologie und der Computerinfrastruktur"
+64.1,Zentralbanken und Kreditinstitute,64,Erbringung von Finanzdienstleistungen,L – Erbringung von Finanz- und Versicherungsdienstleistungen
+64.2,Beteiligungsgesellschaften und Finanzierungs-Conduits,64,Erbringung von Finanzdienstleistungen,L – Erbringung von Finanz- und Versicherungsdienstleistungen
+64.3,Treuhand- und sonstige Fonds u. Ä. Finanzinstitutionen,64,Erbringung von Finanzdienstleistungen,L – Erbringung von Finanz- und Versicherungsdienstleistungen
+64.9,Sonstige Finanzierungsinstitutionen,64,Erbringung von Finanzdienstleistungen,L – Erbringung von Finanz- und Versicherungsdienstleistungen
+65.1,Versicherungen,65,"Versicherungen, Rückversicherungen und Pensionskassen, ohne Sozialversicherung",L – Erbringung von Finanz- und Versicherungsdienstleistungen
+65.2,Rückversicherungen,65,"Versicherungen, Rückversicherungen und Pensionskassen, ohne Sozialversicherung",L – Erbringung von Finanz- und Versicherungsdienstleistungen
+65.3,Pensionskassen und Pensionsfonds,65,"Versicherungen, Rückversicherungen und Pensionskassen, ohne Sozialversicherung",L – Erbringung von Finanz- und Versicherungsdienstleistungen
+66.1,Mit Finanzdienstleistungen verbundene Tätigkeiten,66,Mit Finanz- und Versicherungsdienstleistungen verbundene Tätigkeiten,L – Erbringung von Finanz- und Versicherungsdienstleistungen
+66.2,Mit Versicherungsdienstleistungen und Pensionskassen verbundene Tätigkeiten,66,Mit Finanz- und Versicherungsdienstleistungen verbundene Tätigkeiten,L – Erbringung von Finanz- und Versicherungsdienstleistungen
+66.3,Fondsmanagement,66,Mit Finanz- und Versicherungsdienstleistungen verbundene Tätigkeiten,L – Erbringung von Finanz- und Versicherungsdienstleistungen
+68.1,"Kauf und Verkauf von eigenen Grundstücken, Gebäuden und Wohnungen sowie Erschließung von Grundstücken",68,Grundstücks- und Wohnungswesen,M – Grundstücks- und Wohnungswesen
+68.2,"Vermietung, Verpachtung von eigenen oder geleasten Grundstücken, Gebäuden und Wohnungen",68,Grundstücks- und Wohnungswesen,M – Grundstücks- und Wohnungswesen
+68.3,"Vermittlung und Verwaltung von Grundstücken, Gebäuden und Wohnungen für Dritte",68,Grundstücks- und Wohnungswesen,M – Grundstücks- und Wohnungswesen
+69.1,Rechtsberatung,69,"Rechts- und Steuerberatung, Wirtschaftsprüfung",N – Erbringung von wissenschaftlichen und technischen Dienstleistungen
+69.2,Wirtschaftsprüfung und Steuerberatung; Buchführung,69,"Rechts- und Steuerberatung, Wirtschaftsprüfung",N – Erbringung von wissenschaftlichen und technischen Dienstleistungen
+70.1,Verwaltung und Führung von Unternehmen und Betrieben,70,Verwaltung und Führung von Unternehmen und Betrieben; Unternehmensberatung,N – Erbringung von wissenschaftlichen und technischen Dienstleistungen
+70.2,Unternehmensberatung,70,Verwaltung und Führung von Unternehmen und Betrieben; Unternehmensberatung,N – Erbringung von wissenschaftlichen und technischen Dienstleistungen
+71.1,Tätigkeiten von Architektur- und Ingenieurbüros,71,"Tätigkeiten von Architektur- und Ingenieurbüros; technische, physikalische und chemische Untersuchung",N – Erbringung von wissenschaftlichen und technischen Dienstleistungen
+71.2,"Technische, physikalische und chemische Untersuchung",71,"Tätigkeiten von Architektur- und Ingenieurbüros; technische, physikalische und chemische Untersuchung",N – Erbringung von wissenschaftlichen und technischen Dienstleistungen
+72.1,"Forschung und Entwicklung im Bereich Natur-, Ingenieur-, Agrarwissenschaften und Medizin",72,Forschung und Entwicklung,N – Erbringung von wissenschaftlichen und technischen Dienstleistungen
+72.2,"Forschung und Entwicklung im Bereich Rechts-, Wirtschafts- und Sozialwissenschaften sowie im Bereich Sprach-, Kultur- und Kunstwissenschaften",72,Forschung und Entwicklung,N – Erbringung von wissenschaftlichen und technischen Dienstleistungen
+73.1,Werbung,73,Werbung und Marktforschung sowie Public-Relations-Beratung,N – Erbringung von wissenschaftlichen und technischen Dienstleistungen
+74.2,Fotografie und Fotolabors,74,Sonstige wissenschaftliche und technische Tätigkeiten,N – Erbringung von wissenschaftlichen und technischen Dienstleistungen
+74.9,Sonstige wissenschaftliche und technische Tätigkeiten a. n. g.,74,Sonstige wissenschaftliche und technische Tätigkeiten,N – Erbringung von wissenschaftlichen und technischen Dienstleistungen
+75.0,Veterinärwesen,75,Veterinärwesen,N – Erbringung von wissenschaftlichen und technischen Dienstleistungen
+77.1,Vermietung von Kraftwagen,77,Vermietung und Leasing,O – Erbringung von sonstigen wirtschaftlichen Dienstleistungen
+77.2,Vermietung von Gebrauchsgütern,77,Vermietung und Leasing,O – Erbringung von sonstigen wirtschaftlichen Dienstleistungen
+77.3,"Vermietung von Maschinen, Geräten und sonstigen beweglichen Sachen",77,Vermietung und Leasing,O – Erbringung von sonstigen wirtschaftlichen Dienstleistungen
+77.4,Leasing von nichtfinanziellen immateriellen Vermögensgütern ohne Copyrights,77,Vermietung und Leasing,O – Erbringung von sonstigen wirtschaftlichen Dienstleistungen
+78.1,Vermittlung von Arbeitskräften,78,Vermittlung und Überlassung von Arbeitskräften,O – Erbringung von sonstigen wirtschaftlichen Dienstleistungen
+78.2,Überlassung von Arbeitskräften und sonstige Personaldienstleistungen,78,Vermittlung und Überlassung von Arbeitskräften,O – Erbringung von sonstigen wirtschaftlichen Dienstleistungen
+79.1,Reisebüros und Reiseveranstalter,79,"Reisebüros, Reiseveranstalter und Erbringung sonstiger Reservierungsdienstleistungen",O – Erbringung von sonstigen wirtschaftlichen Dienstleistungen
+79.9,Erbringung sonstiger Reservierungsdienstleistungen,79,"Reisebüros, Reiseveranstalter und Erbringung sonstiger Reservierungsdienstleistungen",O – Erbringung von sonstigen wirtschaftlichen Dienstleistungen
+80.0,Wach- und Sicherheitsdienste sowie Detekteien,80,Wach- und Sicherheitsdienste sowie Detekteien,O – Erbringung von sonstigen wirtschaftlichen Dienstleistungen
+81.1,Hausmeisterdienste,81,Gebäudebetreuung; Garten- und Landschaftsbau,O – Erbringung von sonstigen wirtschaftlichen Dienstleistungen
+81.2,"Reinigung von Gebäuden, Straßen und Verkehrsmitteln",81,Gebäudebetreuung; Garten- und Landschaftsbau,O – Erbringung von sonstigen wirtschaftlichen Dienstleistungen
+81.3,Garten- und Landschaftsbau sowie Erbringung von sonstigen gärtnerischen Dienstleistungen,81,Gebäudebetreuung; Garten- und Landschaftsbau,O – Erbringung von sonstigen wirtschaftlichen Dienstleistungen
+82.1,"Sekretariats- und Schreibdienste, Copy-Shops",82,Erbringung von wirtschaftlichen Dienstleistungen für Unternehmen und Privatpersonen,O – Erbringung von sonstigen wirtschaftlichen Dienstleistungen
+82.2,Call Center,82,Erbringung von wirtschaftlichen Dienstleistungen für Unternehmen und Privatpersonen,O – Erbringung von sonstigen wirtschaftlichen Dienstleistungen
+82.3,"Messe-, Kongress- und Business-Event-Veranstalter",82,Erbringung von wirtschaftlichen Dienstleistungen für Unternehmen und Privatpersonen,O – Erbringung von sonstigen wirtschaftlichen Dienstleistungen
+82.4,Vermittlungstätigkeiten für die Erbringung von wirtschaftlichen Dienstleistungen für Unternehmen und Privatpersonen a. n. g.,82,Erbringung von wirtschaftlichen Dienstleistungen für Unternehmen und Privatpersonen,O – Erbringung von sonstigen wirtschaftlichen Dienstleistungen
+82.9,Erbringung wirtschaftlicher Dienstleistungen für Unternehmen und Privatpersonen a. n. g.,82,Erbringung von wirtschaftlichen Dienstleistungen für Unternehmen und Privatpersonen,O – Erbringung von sonstigen wirtschaftlichen Dienstleistungen
+84.1,Öffentliche Verwaltung,84,"Öffentliche Verwaltung, Verteidigung; Sozialversicherung","P – Öffentliche Verwaltung, Verteidigung; Sozialversicherung"
+84.2,"Auswärtige Angelegenheiten, Verteidigung, Rechtspflege/Justiz, öffentliche Sicherheit und Ordnung",84,"Öffentliche Verwaltung, Verteidigung; Sozialversicherung","P – Öffentliche Verwaltung, Verteidigung; Sozialversicherung"
+84.3,Sozialversicherung,84,"Öffentliche Verwaltung, Verteidigung; Sozialversicherung","P – Öffentliche Verwaltung, Verteidigung; Sozialversicherung"
+85.1,Kindergärten und Vorschulen,85,Erziehung und Unterricht,Q – Erziehung und Unterricht
+85.2,Grundschulen/Volksschulen,85,Erziehung und Unterricht,Q – Erziehung und Unterricht
+85.3,"Weiterführende Schulen und postsekundärer, nicht tertiärer Unterricht",85,Erziehung und Unterricht,Q – Erziehung und Unterricht
+85.5,Sonstiger Unterricht,85,Erziehung und Unterricht,Q – Erziehung und Unterricht
+85.6,Erbringung von Dienstleistungen für den Unterricht,85,Erziehung und Unterricht,Q – Erziehung und Unterricht
+86.1,Krankenhäuser,86,Gesundheitswesen,R – Gesundheits- und Sozialwesen
+86.2,Arzt- und Zahnarztpraxen,86,Gesundheitswesen,R – Gesundheits- und Sozialwesen
+86.9,Sonstiges Gesundheitswesen,86,Gesundheitswesen,R – Gesundheits- und Sozialwesen
+87.1,Pflegeheime,87,"Heime, ohne Erholungs- und Ferienheime",R – Gesundheits- und Sozialwesen
+87.2,"Stationäre Einrichtungen zur psychosozialen Betreuung, Suchtbekämpfung",87,"Heime, ohne Erholungs- und Ferienheime",R – Gesundheits- und Sozialwesen
+87.3,Seniorenwohnheime und Wohnheime für Menschen mit Behinderung,87,"Heime, ohne Erholungs- und Ferienheime",R – Gesundheits- und Sozialwesen
+87.9,"Sonstige Heime, ohne Erholungs- und Ferienheime, und Tätigkeiten für stationäre Betreuung",87,"Heime, ohne Erholungs- und Ferienheime",R – Gesundheits- und Sozialwesen
+88.1,Soziale Betreuung von älterern Menschen und von Menschen mit Behinderung,88,"Sozialwesen, ohne Heime",R – Gesundheits- und Sozialwesen
+88.9,"Sonstiges Sozialwesen, ohne Heime",88,"Sozialwesen, ohne Heime",R – Gesundheits- und Sozialwesen
+90.2,Darstellende Kunst,90,Kunstschaffende Tätigkeiten und Tätigkeiten in der darstellenden Kunst,"S – Kunst, Sport und Erholung"
+91.1,Bibliotheken und Archive,91,"Bibliotheken, Archive, Museen, botanische und zoologische Gärten","S – Kunst, Sport und Erholung"
+91.2,"Museen, Sammlungen, historische Stätten und Denkmäler",91,"Bibliotheken, Archive, Museen, botanische und zoologische Gärten","S – Kunst, Sport und Erholung"
+91.4,Botanische und zoologische Gärten sowie Naturparks,91,"Bibliotheken, Archive, Museen, botanische und zoologische Gärten","S – Kunst, Sport und Erholung"
+92.0,"Spiel-, Wett- und Lotteriewesen",92,"Spiel-, Wett- und Lotteriewesen","S – Kunst, Sport und Erholung"
+93.1,Erbringung von Dienstleistungen des Sports ,93,"Erbringung von Dienstleistungen des Sports, der Unterhaltung und der Erholung","S – Kunst, Sport und Erholung"
+93.2,Erbringung von sonstigen Dienstleistungen der Unterhaltung und der Erholung,93,"Erbringung von Dienstleistungen des Sports, der Unterhaltung und der Erholung","S – Kunst, Sport und Erholung"
+94.1,"Wirtschafts- und Arbeitgeberverbände, Berufsorganisationen",94,"Interessenvertretungen sowie kirchliche und sonstige religiöse Vereinigungen, ohne Sozialwesen und Sport",T – Erbringung von sonstigen Dienstleistungen
+94.9,Kirchliche Vereinigungen; politische Parteien sowie sonstige Interessenvertretungen und Vereinigungen,94,"Interessenvertretungen sowie kirchliche und sonstige religiöse Vereinigungen, ohne Sozialwesen und Sport",T – Erbringung von sonstigen Dienstleistungen
+95.1,Reparatur und Instandhaltung von Datenverarbeitungs- und Telekommunikationsgeräten,95,Reparatur und Instandhaltung von Datenverarbeitungsgeräten und Gebrauchsgütern sowie von Kraftwagen und Krafträdern,T – Erbringung von sonstigen Dienstleistungen
+95.2,Reparatur und Instandhaltung von Gebrauchsgütern,95,Reparatur und Instandhaltung von Datenverarbeitungsgeräten und Gebrauchsgütern sowie von Kraftwagen und Krafträdern,T – Erbringung von sonstigen Dienstleistungen
+95.3,Reparatur und Instandhaltung von Kraftwagen und Krafträdern,95,Reparatur und Instandhaltung von Datenverarbeitungsgeräten und Gebrauchsgütern sowie von Kraftwagen und Krafträdern,T – Erbringung von sonstigen Dienstleistungen
+96.1,Wäscherei und chemische Reinigung,96,Erbringung von sonstigen überwiegend persönlichen Dienstleistungen,T – Erbringung von sonstigen Dienstleistungen
+96.3,Bestattungswesen,96,Erbringung von sonstigen überwiegend persönlichen Dienstleistungen,T – Erbringung von sonstigen Dienstleistungen
+96.4,Vermittlungstätigkeiten für überwiegend persönliche Dienstleistungen,96,Erbringung von sonstigen überwiegend persönlichen Dienstleistungen,T – Erbringung von sonstigen Dienstleistungen
+96.9,Erbringung von sonstigen überwiegend persönlichen Dienstleistungen,96,Erbringung von sonstigen überwiegend persönlichen Dienstleistungen,T – Erbringung von sonstigen Dienstleistungen
+97.0,Private Haushalte mit Hauspersonal,97,Private Haushalte mit Hauspersonal,U – Private Haushalte mit Hauspersonal sowie Herstellung von Waren und Erbringung von Dienstleistungen durch private Haushalte für den Eigenbedarf ohne ausgeprägten Schwerpunkt
+98.1,Herstellung von Waren durch private Haushalte für den Eigenbedarf ohne ausgeprägten Schwerpunkt,98,Herstellung von Waren und Erbringung von Dienstleistungen durch private Haushalte für den Eigenbedarf ohne ausgeprägten Schwerpunkt,U – Private Haushalte mit Hauspersonal sowie Herstellung von Waren und Erbringung von Dienstleistungen durch private Haushalte für den Eigenbedarf ohne ausgeprägten Schwerpunkt
+98.2,Erbringungen von Dienstleistungen durch private Haushalte für den Eigenbedarf ohne ausgeprägten Schwerpunkt,98,Herstellung von Waren und Erbringung von Dienstleistungen durch private Haushalte für den Eigenbedarf ohne ausgeprägten Schwerpunkt,U – Private Haushalte mit Hauspersonal sowie Herstellung von Waren und Erbringung von Dienstleistungen durch private Haushalte für den Eigenbedarf ohne ausgeprägten Schwerpunkt
+99.0,Exterritoriale Organisationen und Körperschaften,99,Exterritoriale Organisationen und Körperschaften,V – Exterritoriale Organisationen und Körperschaften
