@@ -65,6 +65,7 @@ All commands are run from the repository folder.
 | `04_nace_models_division` | baseline models (TF-IDF + linear SVM), inputs I1-I4, classification report, PR curves, first AutoGluon runs | laptop (~1.5 h) |
 | `05_autogluon_features` | AutoGluon with text, company features, or both; feature importance; PR curves | BHT cluster (hours) |
 | `06_model_comparison` | all models side by side with 95 % bootstrap confidence intervals; paired tests SVM vs AutoGluon and I1 vs I2 vs I3 (no training, uses saved predictions) | laptop (~2 min) |
+| `07_svm_tuning` | tuning the TF-IDF + linear SVM with 5-fold grouped cross-validation (C, class weights, text settings, company-name block); final scores on the PfA test set | BHT cluster (~2-4 h) |
 
 Before sharing a notebook: *Restart & Run All*, then save, so that code and outputs belong together.
 

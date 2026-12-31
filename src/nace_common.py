@@ -113,6 +113,12 @@ def _as_arrays(y_true, top):
     return t, top[:, 0], (top == t[:, None]).any(axis=1)
 
 
+def scores(y_true, top):
+    """Metrics of one model on one test set (no bootstrap): top-1/top-3 accuracy, macro precision/recall/F1,
+    weighted precision/F1. top: array (n, 3) with the 3 best labels per company, best first."""
+    return _metrics(*_as_arrays(y_true, top))
+
+
 def bootstrap_ci(y_true, top, n_boot=1000, seed=SEED, alpha=0.05):
     """95 % percentile bootstrap intervals (Efron & Tibshirani 1993) for top-1/top-3 accuracy, macro precision,
     macro recall, macro F1 (scikit-learn default: averaged over all divisions in the test set or the predictions)
