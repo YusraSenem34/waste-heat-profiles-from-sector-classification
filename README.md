@@ -64,6 +64,7 @@ All commands are run from the repository folder.
 | `03_web_scraping` | scraping rules, success rate, pages, languages, final website texts | laptop |
 | `04_nace_models_division` | baseline models (TF-IDF + linear SVM), inputs I1-I4, classification report, PR curves, first AutoGluon runs | laptop (~1.5 h) |
 | `05_autogluon_features` | AutoGluon with text, company features, or both; feature importance; PR curves | BHT cluster (hours) |
+| `06_model_comparison` | all models side by side with 95 % bootstrap confidence intervals; paired tests SVM vs AutoGluon and I1 vs I2 vs I3 (no training, uses saved predictions) | laptop (~2 min) |
 
 Before sharing a notebook: *Restart & Run All*, then save, so that code and outputs belong together.
 
@@ -82,5 +83,7 @@ pip install torch --index-url https://download.pytorch.org/whl/cpu
 pip install -r requirements.txt
 pip freeze > requirements-lock.txt     # exact versions of the run; commit this file
 ```
+
+Check that all data files are in place: `python tools/check_setup.py`.
 
 For step 01, copy `.env.example` to `.env` and fill in the address and password. `.env` is never committed.

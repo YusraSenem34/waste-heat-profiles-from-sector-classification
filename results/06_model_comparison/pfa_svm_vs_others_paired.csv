@@ -1,0 +1,36 @@
+SVM minus,metric,difference,95 % interval,share SVM > other,interval excludes 0
+M0 most common class,top-1 accuracy,0.578,"[0.534, 0.622]",1.0,True
+M0 most common class,top-3 accuracy,0.666,"[0.624, 0.708]",1.0,True
+M0 most common class,macro precision,0.342,"[0.309, 0.429]",1.0,True
+M0 most common class,macro recall,0.381,"[0.315, 0.447]",1.0,True
+M0 most common class,macro F1,0.355,"[0.313, 0.428]",1.0,True
+M0 most common class,weighted precision,0.675,"[0.643, 0.726]",1.0,True
+M0 most common class,weighted F1,0.657,"[0.618, 0.700]",1.0,True
+"AutoGluon default, text (medium, 30 min)",top-1 accuracy,0.194,"[0.154, 0.233]",1.0,True
+"AutoGluon default, text (medium, 30 min)",top-3 accuracy,0.206,"[0.163, 0.250]",1.0,True
+"AutoGluon default, text (medium, 30 min)",macro precision,0.11,"[0.058, 0.172]",1.0,True
+"AutoGluon default, text (medium, 30 min)",macro recall,0.161,"[0.093, 0.213]",1.0,True
+"AutoGluon default, text (medium, 30 min)",macro F1,0.146,"[0.091, 0.197]",1.0,True
+"AutoGluon default, text (medium, 30 min)",weighted precision,0.183,"[0.138, 0.244]",1.0,True
+"AutoGluon default, text (medium, 30 min)",weighted F1,0.221,"[0.183, 0.264]",1.0,True
+"AutoGluon LR, text (medium, 30 min)",top-1 accuracy,0.283,"[0.237, 0.327]",1.0,True
+"AutoGluon LR, text (medium, 30 min)",top-3 accuracy,0.272,"[0.233, 0.312]",1.0,True
+"AutoGluon LR, text (medium, 30 min)",macro precision,0.118,"[0.068, 0.197]",1.0,True
+"AutoGluon LR, text (medium, 30 min)",macro recall,0.204,"[0.135, 0.266]",1.0,True
+"AutoGluon LR, text (medium, 30 min)",macro F1,0.181,"[0.128, 0.241]",1.0,True
+"AutoGluon LR, text (medium, 30 min)",weighted precision,0.191,"[0.146, 0.250]",1.0,True
+"AutoGluon LR, text (medium, 30 min)",weighted F1,0.261,"[0.217, 0.306]",1.0,True
+"AutoGluon LR, text (medium, 2 h)",top-1 accuracy,0.317,"[0.273, 0.361]",1.0,True
+"AutoGluon LR, text (medium, 2 h)",top-3 accuracy,0.317,"[0.273, 0.356]",1.0,True
+"AutoGluon LR, text (medium, 2 h)",macro precision,0.167,"[0.111, 0.242]",1.0,True
+"AutoGluon LR, text (medium, 2 h)",macro recall,0.21,"[0.149, 0.289]",1.0,True
+"AutoGluon LR, text (medium, 2 h)",macro F1,0.206,"[0.153, 0.272]",1.0,True
+"AutoGluon LR, text (medium, 2 h)",weighted precision,0.239,"[0.194, 0.295]",1.0,True
+"AutoGluon LR, text (medium, 2 h)",weighted F1,0.298,"[0.254, 0.343]",1.0,True
+"AutoGluon default, text + features (best, 240 min)",top-1 accuracy,0.061,"[0.027, 0.094]",1.0,True
+"AutoGluon default, text + features (best, 240 min)",top-3 accuracy,0.053,"[0.022, 0.086]",1.0,True
+"AutoGluon default, text + features (best, 240 min)",macro precision,0.046,"[-0.027, 0.085]",0.85,False
+"AutoGluon default, text + features (best, 240 min)",macro recall,0.085,"[-0.002, 0.117]",0.974,False
+"AutoGluon default, text + features (best, 240 min)",macro F1,0.066,"[-0.004, 0.102]",0.963,False
+"AutoGluon default, text + features (best, 240 min)",weighted precision,0.082,"[0.036, 0.128]",0.999,True
+"AutoGluon default, text + features (best, 240 min)",weighted F1,0.085,"[0.053, 0.121]",1.0,True
