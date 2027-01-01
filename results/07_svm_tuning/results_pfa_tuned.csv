@@ -1,0 +1,5 @@
+test_set,input,model,level,n,top1_acc,top3_acc,macro_f1,macro_f1_all
+PFA,I3,SVM tuned (text),division,545,0.695,0.857,0.432,0.394
+PFA,I3,SVM tuned (text),section,545,0.855,0.943,0.527,0.475
+PFA,I3,SVM tuned (text + name),division,545,0.701,0.861,0.419,0.389
+PFA,I3,SVM tuned (text + name),section,545,0.877,0.956,0.525,0.472
