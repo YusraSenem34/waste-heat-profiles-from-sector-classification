@@ -18,6 +18,7 @@ results/**/pfa_predictions_*.csv
 results/**/val_predictions_*.csv
 results/**/*.npz
 results/**/log_*.txt
+results/**/work/
 *.xlsx
 notebooks/*.html
 notebooks/*_done.ipynb
